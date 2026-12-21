@@ -1,7 +1,7 @@
 # Drupal + Next.js Headless Starter
 
 > Production-ready headless starter: Drupal 10 as a GraphQL backend + Next.js 14 App Router frontend.  
-> Built by [Carlos Del Hierro](https://www.carlosdelhierro.com) — Drupal Senior Developer.
+> Built by [Carlos Del Hierro](https://www.carlosdelhierro.dev) — Drupal Senior Developer.
 
 [![Drupal](https://img.shields.io/badge/Drupal-10.x-0678BE?style=flat-square&logo=drupal)](https://www.drupal.org)
 [![Next.js](https://img.shields.io/badge/Next.js-14-000000?style=flat-square&logo=next.js)](https://nextjs.org)
@@ -541,7 +541,7 @@ Uncomment the `Authorization` header in the `drupalClient` initialization in `sr
 ## Author
 
 **Carlos Del Hierro** — Drupal Senior Developer
-🌐 [carlosdelhierro.com](https://www.carlosdelhierro.com)
+🌐 [carlosdelhierro.dev](https://www.carlosdelhierro.dev)
 💼 [LinkedIn](https://www.linkedin.com/in/carlosdelhierrodev)
 🐙 [GitHub](https://github.com/cdelhierro5)
 
