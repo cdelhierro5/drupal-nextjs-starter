@@ -1,5 +1,8 @@
 # Drupal + Next.js Headless Starter
 
+[![CI](https://github.com/cdelhierro5/drupal-nextjs-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/cdelhierro5/drupal-nextjs-starter/actions/workflows/ci.yml)
+
+
 > **Estado del repositorio:** Starter de referencia con **Drupal 10 / Next.js 14**, sin mantenimiento activo. Para proyectos nuevos en Drupal 11, consulta la guía gratuita en [carlosdelhierro.dev/recursos/drupal-11](https://www.carlosdelhierro.dev/recursos/drupal-11).
 
 
