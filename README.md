@@ -1,5 +1,8 @@
 # Drupal + Next.js Headless Starter
 
+> **Estado del repositorio:** Starter de referencia con **Drupal 10 / Next.js 14**, sin mantenimiento activo. Para proyectos nuevos en Drupal 11, consulta la guía gratuita en [carlosdelhierro.dev/recursos/drupal-11](https://www.carlosdelhierro.dev/recursos/drupal-11).
+
+
 > Production-ready headless starter: Drupal 10 as a GraphQL backend + Next.js 14 App Router frontend.  
 > Built by [Carlos Del Hierro](https://www.carlosdelhierro.dev) — Drupal Senior Developer.
 

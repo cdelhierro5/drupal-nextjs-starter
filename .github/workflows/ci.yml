@@ -1,0 +1,16 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node -e "JSON.parse(require('fs').readFileSync('frontend/package.json','utf8')); console.log('frontend/package.json OK');"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - run: find backend -type f \( -name "*.php" -o -name "*.module" \) -print0 | xargs -0 -r -n1 php -l
